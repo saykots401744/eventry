@@ -1,0 +1,76 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  /* Palette
+     Charcoal Brown  #212922  hsl(127 11% 15%)
+     Pine Teal       #294936  hsl(144 28% 22%)
+     Granite         #3e6259  hsl(165 23% 31%)
+     Jungle Teal     #5b8266  hsl(137 18% 43%)
+  */
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 127 11% 15%;
+    --card: 0 0% 100%;
+    --card-foreground: 127 11% 15%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 127 11% 15%;
+    --primary: 137 18% 43%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 137 15% 93%;
+    --secondary-foreground: 144 28% 22%;
+    --muted: 137 15% 93%;
+    --muted-foreground: 165 23% 40%;
+    --accent: 137 15% 90%;
+    --accent-foreground: 144 28% 22%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 137 15% 87%;
+    --input: 137 15% 87%;
+    --ring: 137 18% 43%;
+    --radius: 0.5rem;
+  }
+
+  .dark {
+    --background: 127 11% 12%;
+    --foreground: 0 0% 96%;
+    --card: 144 28% 18%;
+    --card-foreground: 0 0% 96%;
+    --popover: 144 28% 16%;
+    --popover-foreground: 0 0% 96%;
+    --primary: 137 22% 52%;
+    --primary-foreground: 127 11% 10%;
+    --secondary: 165 23% 24%;
+    --secondary-foreground: 0 0% 96%;
+    --muted: 144 28% 22%;
+    --muted-foreground: 137 15% 65%;
+    --accent: 165 23% 26%;
+    --accent-foreground: 0 0% 96%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 96%;
+    --border: 144 28% 25%;
+    --input: 144 28% 25%;
+    --ring: 137 22% 52%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-background text-foreground;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+}
