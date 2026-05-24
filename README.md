@@ -4,6 +4,23 @@ A full-stack event management platform built with Next.js 15 and Supabase. Organ
 
 ---
 
+## Demo & Live Preview
+
+You can try out the live application here: **[Live Website Link](https://eventry.saykot-aus.workers.dev/)**
+
+To test the different role-based dashboards and features without creating a new account, you can use the following demo credentials:
+
+| Role | Email | Password | What to test |
+| :--- | :--- | :--- | :--- |
+| **Super Admin** | `refattahsin1@gmail.com` | `123qweasd` | Platform analytics, approving organizer applications, pinning featured events. |
+| **Organizer** | `tahsinrefat2@gmail.com` | `123qweasd` | Creating events, ticket tiers, managing agendas, and viewing event revenue. |
+| **Attendee** | `saykot-aus@gmail.com` | `123qweasd` | Browsing events, purchasing tickets, and viewing QR-coded passes. |
+
+> 💡 **Note for Staff Role:** To test the **Staff** QR-scanning view, log in as the Organizer, navigate to your team management tab, and invite a new staff member or use an existing team member's account. 
+>**PayPal API has not created. So, try to buy the FREE tickets.**
+
+---
+
 ## What it does
 
 **For attendees** — browse public events, buy tickets (free or paid via PayPal), receive QR-coded passes, manage upcoming events from a personal dashboard, and download iCal files.
